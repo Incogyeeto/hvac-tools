@@ -14,7 +14,7 @@ Then open `http://localhost:8000`. The app shell is cached on first load. While 
 
 ## Deploy to GitHub Pages
 
-Commit these files to a repository, then enable GitHub Pages for the branch and directory containing `index.html` (for example, the repository root). App, manifest, data, and service-worker references are relative to the app directory, so the project also works from a GitHub Pages subpath. Load it online once to install the offline cache.
+The `Deploy to GitHub Pages` workflow publishes the repository root whenever changes are pushed to `main`, or when run manually from the Actions tab. In the repository's Pages settings, set the build and deployment source to **GitHub Actions**. App, manifest, data, and service-worker references are relative to the app directory, so the project also works from a GitHub Pages subpath. Load it online once to install the offline cache.
 
 The service worker uses network-first caching, bypasses the browser HTTP cache for freshness checks, and removes its older versioned caches on activation. Bump `CACHE_NAME` in `sw.js` when changing the cache format or shell list.
 
