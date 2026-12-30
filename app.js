@@ -142,7 +142,16 @@ aboutDialog.addEventListener("click", (event) => {
 
 if ("serviceWorker" in navigator && location.protocol !== "file:") {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js").catch((error) => {
+    navigator.serviceWorker.register("./sw.js", {
+      scope: "./",
+      updateViaCache: "none",
+    }).then((registration) => {
+      if (navigator.onLine) {
+        registration.update().catch((error) => {
+          console.warn("Service worker update check deferred; the cached app remains available.", error);
+        });
+      }
+    }).catch((error) => {
       console.error("Service worker registration failed:", error);
     });
   });

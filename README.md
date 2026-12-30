@@ -10,11 +10,13 @@ Serve this directory over HTTP (the app uses `fetch()` and a service worker, so 
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000`. The app shell is cached on first load and is available offline afterward.
+Then open `http://localhost:8000`. The app shell is cached on first load. While online, app files are fetched with cache revalidation and refresh the offline copy; when offline, the latest cached files are used.
 
 ## Deploy to GitHub Pages
 
-Commit these files to a repository, then enable GitHub Pages for the branch and directory containing `index.html` (for example, the repository root). All app references are relative so the app also works from a project-site subpath. Load it online once to install the offline cache.
+Commit these files to a repository, then enable GitHub Pages for the branch and directory containing `index.html` (for example, the repository root). App, manifest, data, and service-worker references are relative to the app directory, so the project also works from a GitHub Pages subpath. Load it online once to install the offline cache.
+
+The service worker uses network-first caching, bypasses the browser HTTP cache for freshness checks, and removes its older versioned caches on activation. Bump `CACHE_NAME` in `sw.js` when changing the cache format or shell list.
 
 ## Refrigerant data and safety
 
