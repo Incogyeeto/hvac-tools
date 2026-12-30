@@ -1,0 +1,11 @@
+{
+  "name": "Recovery Tank Calculator",
+  "short_name": "Tank Calc",
+  "description": "Offline-first refrigerant recovery cylinder weight estimator.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "icons": []
+}

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101820">
+    <meta name="description" content="Offline-first refrigerant recovery cylinder weight estimator.">
+    <link rel="icon" href="data:,">
+    <title>Recovery Tank Calculator</title>
+    <link rel="manifest" href="./manifest.json">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">FIELD TOOL · OFFLINE READY</p>
+        <h1>Recovery Tank<br>Calculator</h1>
+      </div>
+      <button class="icon-button" id="about-button" type="button" aria-label="About and license">i</button>
+    </header>
+
+    <main>
+      <section class="notice notice-caution" aria-label="Field verification notice">
+        <strong>STARTER DATA — VERIFY BEFORE USE</strong>
+        <p>Refrigerant SG values are intentionally blank until field-verified. This estimator is not a substitute for cylinder markings, manufacturer instructions, or applicable regulations.</p>
+      </section>
+
+      <form id="calculator" novalidate>
+        <section class="panel" aria-labelledby="calc-title">
+          <div class="section-heading">
+            <p class="eyebrow">SINGLE CYLINDER</p>
+            <h2 id="calc-title">Fill limit</h2>
+          </div>
+
+          <label for="refrigerant">Refrigerant</label>
+          <select id="refrigerant" name="refrigerant" required>
+            <option value="">Loading refrigerants…</option>
+          </select>
+
+          <fieldset class="temp-options">
+            <legend>Reference temperature</legend>
+            <label class="choice">
+              <input type="radio" name="reference-temp" value="77" checked>
+              <span><strong>77°F</strong><small>AHRI default</small></span>
+            </label>
+            <label class="choice">
+              <input type="radio" name="reference-temp" value="130">
+              <span><strong>130°F</strong><small>Conservative</small></span>
+            </label>
+          </fieldset>
+
+          <div class="input-grid">
+            <div>
+              <label for="wc">Tank Water Capacity <span>(WC, lb)</span></label>
+              <input id="wc" name="wc" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 47.7">
+            </div>
+            <div>
+              <label for="tw">Tank Tare Weight <span>(TW, lb)</span></label>
+              <input id="tw" name="tw" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 24.0">
+            </div>
+          </div>
+          <div>
+            <label for="gross">Current Gross Scale Weight <span>(optional, lb)</span></label>
+            <input id="gross" name="gross" type="number" inputmode="decimal" min="0" step="any" placeholder="Enter scale reading">
+          </div>
+
+          <div id="alerts" class="alerts" role="status" aria-live="polite"></div>
+          <div class="results" aria-live="polite">
+            <div class="result">
+              <span>Maximum net fill</span>
+              <strong id="max-net">— <small>lb</small></strong>
+            </div>
+            <div class="result">
+              <span>Maximum gross weight</span>
+              <strong id="max-gross">— <small>lb</small></strong>
+            </div>
+            <div class="result result-wide">
+              <span>Remaining safe capacity</span>
+              <strong id="remaining">Enter weights <small>lb</small></strong>
+            </div>
+          </div>
+          <p class="formula">Max net = 0.80 × WC × SG · Max gross = max net + TW</p>
+        </section>
+      </form>
+
+      <section class="panel" aria-labelledby="multi-title">
+        <div class="section-heading">
+          <p class="eyebrow">JOB PLANNING</p>
+          <h2 id="multi-title">Multi-tank estimate</h2>
+        </div>
+        <label for="charge">Total charge to recover <span>(lb)</span></label>
+        <input id="charge" name="charge" type="number" inputmode="decimal" min="0" step="any" placeholder="Enter total charge">
+        <div class="multi-result">
+          <span>Estimated cylinders needed</span>
+          <strong id="cylinder-count">—</strong>
+        </div>
+        <p class="helper">Uses this refrigerant, reference temperature, and WC. Plan for actual cylinder limits and job conditions.</p>
+      </section>
+
+      <footer>
+        <p>Calculations are estimates. Always verify refrigerant properties, cylinder ratings, and fill limits in the field.</p>
+        <button id="footer-about" class="text-button" type="button">About / License · GPL-3.0</button>
+      </footer>
+    </main>
+
+    <dialog id="about-dialog" aria-labelledby="about-title">
+      <div class="dialog-content">
+        <button id="close-about" class="icon-button close-button" type="button" aria-label="Close">×</button>
+        <p class="eyebrow">ABOUT THIS TOOL</p>
+        <h2 id="about-title">Recovery Tank Calculator</h2>
+        <p>Offline-first field estimator for refrigerant recovery cylinder weights. Refrigerant data is maintained separately in <code>data/refrigerants.json</code>.</p>
+        <h3>Field verification required</h3>
+        <p>Starter refrigerant SG values are unverified and blank. Verify current property and service-pressure data with authoritative sources and confirm cylinder markings before use. This tool is informational only and does not replace professional judgment, manufacturer instructions, or applicable codes.</p>
+        <p>Copyright (C) [YEAR] [COPYRIGHT HOLDER]</p>
+        <p>Licensed under the <a href="./LICENSE">GNU General Public License, version 3</a>.</p>
+        <button id="close-about-bottom" class="primary-button" type="button">Close</button>
+      </div>
+    </dialog>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
