@@ -1,102 +1,82 @@
 [
   {
-    "id": "r11",
-    "name": "R-11",
-    "safetyClass": "A1 (verify)",
-    "sg77f": null,
-    "sg130f": null,
+    "id": "r22",
+    "name": "R-22",
+    "safetyClass": "A1",
+    "sg77f": 1.192,
+    "sg130f": 1.062,
     "minCylinderPsig": null,
-    "notes": "SG and pressure values intentionally blank pending field verification.",
-    "source": "UNVERIFIED STARTER PLACEHOLDER — replace with current authoritative documentation."
-  },
-  {
-    "id": "r123",
-    "name": "R-123",
-    "safetyClass": "B1 (verify)",
-    "sg77f": null,
-    "sg130f": null,
-    "minCylinderPsig": null,
-    "notes": "SG and pressure values intentionally blank pending field verification.",
-    "source": "UNVERIFIED STARTER PLACEHOLDER — replace with current authoritative documentation."
-  },
-  {
-    "id": "r134a",
-    "name": "R-134a",
-    "safetyClass": "A1 (verify)",
-    "sg77f": null,
-    "sg130f": null,
-    "minCylinderPsig": null,
-    "notes": "SG and pressure values intentionally blank pending field verification.",
-    "source": "UNVERIFIED STARTER PLACEHOLDER — replace with current authoritative documentation."
+    "notes": "Specific gravity supplied in the 77°F and 130°F table.",
+    "source": "User-provided spreadsheet"
   },
   {
     "id": "r410a",
     "name": "R-410A",
-    "safetyClass": "A1 (verify)",
-    "sg77f": null,
-    "sg130f": null,
+    "safetyClass": "A1",
+    "sg77f": 1.06,
+    "sg130f": 0.876,
     "minCylinderPsig": null,
-    "notes": "SG and pressure values intentionally blank pending field verification.",
-    "source": "UNVERIFIED STARTER PLACEHOLDER — replace with current authoritative documentation."
-  },
-  {
-    "id": "r22",
-    "name": "R-22",
-    "safetyClass": "A1 (verify)",
-    "sg77f": null,
-    "sg130f": null,
-    "minCylinderPsig": null,
-    "notes": "SG and pressure values intentionally blank pending field verification.",
-    "source": "UNVERIFIED STARTER PLACEHOLDER — replace with current authoritative documentation."
-  },
-  {
-    "id": "r32",
-    "name": "R-32",
-    "safetyClass": "A2L (verify)",
-    "sg77f": null,
-    "sg130f": null,
-    "minCylinderPsig": null,
-    "notes": "A2L refrigerant. Verify all requirements. SG and pressure values intentionally blank pending field verification.",
-    "source": "UNVERIFIED STARTER PLACEHOLDER — replace with current authoritative documentation."
+    "notes": "Specific gravity supplied in the 77°F and 130°F table.",
+    "source": "User-provided spreadsheet"
   },
   {
     "id": "r454b",
     "name": "R-454B",
-    "safetyClass": "A2L (verify)",
-    "sg77f": null,
-    "sg130f": null,
+    "safetyClass": "A2L",
+    "sg77f": 0.986,
+    "sg130f": 0.834,
     "minCylinderPsig": null,
-    "notes": "A2L refrigerant. Verify all requirements. SG and pressure values intentionally blank pending field verification.",
-    "source": "UNVERIFIED STARTER PLACEHOLDER — replace with current authoritative documentation."
+    "notes": "A2L refrigerant. Specific gravity supplied in the 77°F and 130°F table.",
+    "source": "User-provided spreadsheet"
+  },
+  {
+    "id": "r134a",
+    "name": "R-134a",
+    "safetyClass": "A1",
+    "sg77f": 1.208,
+    "sg130f": 1.075,
+    "minCylinderPsig": null,
+    "notes": "Specific gravity supplied in the 77°F and 130°F table.",
+    "source": "User-provided spreadsheet"
+  },
+  {
+    "id": "r123",
+    "name": "R-123",
+    "safetyClass": "B1",
+    "sg77f": 1.465,
+    "sg130f": 1.388,
+    "minCylinderPsig": null,
+    "notes": "Specific gravity supplied in the 77°F and 130°F table.",
+    "source": "User-provided spreadsheet"
+  },
+  {
+    "id": "r1233zde",
+    "name": "R-1233zd(E)",
+    "safetyClass": "A1",
+    "sg77f": 1.264,
+    "sg130f": 1.19,
+    "minCylinderPsig": null,
+    "notes": "Specific gravity supplied in the 77°F and 130°F table.",
+    "source": "User-provided spreadsheet"
+  },
+  {
+    "id": "r1234yf",
+    "name": "R-1234yf",
+    "safetyClass": "A2L",
+    "sg77f": 1.093,
+    "sg130f": 0.975,
+    "minCylinderPsig": null,
+    "notes": "A2L refrigerant. Specific gravity supplied in the 77°F and 130°F table.",
+    "source": "User-provided spreadsheet"
   },
   {
     "id": "r513a",
     "name": "R-513A",
-    "safetyClass": "A1 (verify)",
-    "sg77f": null,
-    "sg130f": null,
+    "safetyClass": "A1",
+    "sg77f": 1.172,
+    "sg130f": 1.037,
     "minCylinderPsig": null,
-    "notes": "SG and pressure values intentionally blank pending field verification.",
-    "source": "UNVERIFIED STARTER PLACEHOLDER — replace with current authoritative documentation."
-  },
-  {
-    "id": "r514a",
-    "name": "R-514A",
-    "safetyClass": "B1 (verify)",
-    "sg77f": null,
-    "sg130f": null,
-    "minCylinderPsig": null,
-    "notes": "SG and pressure values intentionally blank pending field verification.",
-    "source": "UNVERIFIED STARTER PLACEHOLDER — replace with current authoritative documentation."
-  },
-  {
-    "id": "r1233zd",
-    "name": "R-1233zd",
-    "safetyClass": "A1 (verify)",
-    "sg77f": null,
-    "sg130f": null,
-    "minCylinderPsig": null,
-    "notes": "SG and pressure values intentionally blank pending field verification.",
-    "source": "UNVERIFIED STARTER PLACEHOLDER — replace with current authoritative documentation."
+    "notes": "Specific gravity supplied in the 77°F and 130°F table.",
+    "source": "User-provided spreadsheet"
   }
 ]
