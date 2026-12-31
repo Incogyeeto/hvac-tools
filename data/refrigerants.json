@@ -36,6 +36,15 @@
     "source": "User-provided spreadsheet"
   },
   {
+    "id": "r11",
+    "name": "R-11",
+    "safetyClass": "A1",
+    "sg77f": 1.489,
+    "sg130f": 1.392,
+    "notes": "Specific gravity supplied in the 77°F and 130°F table.",
+    "source": "User-added"
+  },
+  {
     "id": "r123",
     "name": "R-123",
     "safetyClass": "B1",
