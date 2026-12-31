@@ -1,7 +1,7 @@
 "use strict";
 
 const CACHE_PREFIX = "recovery-tank-calculator-";
-const CACHE_NAME = `${CACHE_PREFIX}v2`;
+const CACHE_NAME = `${CACHE_PREFIX}v3`;
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -9,6 +9,9 @@ const APP_SHELL = [
   "./app.js",
   "./data/refrigerants.json",
   "./manifest.json",
+  "./icons/hvac.svg",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
   "./LICENSE",
 ];
 
