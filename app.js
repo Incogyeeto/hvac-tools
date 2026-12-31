@@ -90,14 +90,7 @@ function render() {
     }
   }
 
-  const pressure = refrigerant.minCylinderPsig;
-  if (pressure !== null && Number.isFinite(pressure)) {
-    if (pressure > 400) {
-      addAlert(`Required minimum cylinder service pressure (${pressure} psig) exceeds a standard 400 psig cylinder. Do not use a 400 psig cylinder.`, true);
-    }
-  } else {
-    addAlert("Minimum cylinder service pressure is not verified for this refrigerant. Check manufacturer and cylinder requirements.");
-  }
+  addAlert("Do not exceed the cylinder's service pressure rating. Refer to the cylinder stamp.", true);
 
   if (refrigerant.safetyClass.toLowerCase().includes("a2l")) {
     addAlert("A2L refrigerant: confirm cylinder, transport, ventilation, ignition-control, and local requirements.", true);

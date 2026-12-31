@@ -22,7 +22,7 @@ The service worker uses network-first caching, bypasses the browser HTTP cache f
 
 ## Refrigerant data and safety
 
-SG and minimum cylinder service-pressure values are intentionally `null` in the starter data. Update them only after verification against current, authoritative documentation; include the source and date in each entry. The calculator will not compute limits without SG data. Always verify cylinder markings, refrigerant handling requirements, applicable regulations, and actual field conditions. This tool is informational and is not a substitute for professional judgment or manufacturer instructions.
+SG values are provided in the starter data and should be updated only after verification against current, authoritative documentation; include the source and date in each entry. The calculator will not compute limits without SG data. Do not exceed the cylinder's service pressure rating; refer to the cylinder stamp. Always verify cylinder markings, refrigerant handling requirements, applicable regulations, and actual field conditions. This tool is informational and is not a substitute for professional judgment or manufacturer instructions.
 
 ## License
 

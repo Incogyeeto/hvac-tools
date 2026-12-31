@@ -5,7 +5,6 @@
     "safetyClass": "A1",
     "sg77f": 1.192,
     "sg130f": 1.062,
-    "minCylinderPsig": null,
     "notes": "Specific gravity supplied in the 77°F and 130°F table.",
     "source": "User-provided spreadsheet"
   },
@@ -15,7 +14,6 @@
     "safetyClass": "A1",
     "sg77f": 1.06,
     "sg130f": 0.876,
-    "minCylinderPsig": null,
     "notes": "Specific gravity supplied in the 77°F and 130°F table.",
     "source": "User-provided spreadsheet"
   },
@@ -25,7 +23,6 @@
     "safetyClass": "A2L",
     "sg77f": 0.986,
     "sg130f": 0.834,
-    "minCylinderPsig": null,
     "notes": "A2L refrigerant. Specific gravity supplied in the 77°F and 130°F table.",
     "source": "User-provided spreadsheet"
   },
@@ -35,7 +32,6 @@
     "safetyClass": "A1",
     "sg77f": 1.208,
     "sg130f": 1.075,
-    "minCylinderPsig": null,
     "notes": "Specific gravity supplied in the 77°F and 130°F table.",
     "source": "User-provided spreadsheet"
   },
@@ -45,7 +41,6 @@
     "safetyClass": "B1",
     "sg77f": 1.465,
     "sg130f": 1.388,
-    "minCylinderPsig": null,
     "notes": "Specific gravity supplied in the 77°F and 130°F table.",
     "source": "User-provided spreadsheet"
   },
@@ -55,7 +50,6 @@
     "safetyClass": "A1",
     "sg77f": 1.264,
     "sg130f": 1.19,
-    "minCylinderPsig": null,
     "notes": "Specific gravity supplied in the 77°F and 130°F table.",
     "source": "User-provided spreadsheet"
   },
@@ -65,7 +59,6 @@
     "safetyClass": "A2L",
     "sg77f": 1.093,
     "sg130f": 0.975,
-    "minCylinderPsig": null,
     "notes": "A2L refrigerant. Specific gravity supplied in the 77°F and 130°F table.",
     "source": "User-provided spreadsheet"
   },
@@ -75,7 +68,6 @@
     "safetyClass": "A1",
     "sg77f": 1.172,
     "sg130f": 1.037,
-    "minCylinderPsig": null,
     "notes": "Specific gravity supplied in the 77°F and 130°F table.",
     "source": "User-provided spreadsheet"
   }
