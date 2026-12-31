@@ -207,3 +207,27 @@ code { overflow-wrap: anywhere; color: var(--accent); }
   .input-grid { grid-template-columns: 1fr; gap: 0; }
   .input-grid input { margin-bottom: 15px; }
 }
+
+@media (min-width: 840px) {
+  .topbar, main { width: min(100% - 48px, 1120px); }
+
+  .topbar { align-items: center; padding: 36px 0 28px; }
+
+  main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(280px, 0.85fr);
+    grid-template-areas:
+      "notice notice"
+      "calculator planning"
+      "footer footer";
+    gap: 20px;
+    align-items: start;
+  }
+
+  .notice { grid-area: notice; margin: 0; }
+  #calculator { grid-area: calculator; min-width: 0; }
+  #calculator .panel, main > .panel { margin: 0; }
+  main > .panel[aria-labelledby="multi-title"] { grid-area: planning; }
+  footer { grid-area: footer; }
+  .input-grid { gap: 18px; }
+}

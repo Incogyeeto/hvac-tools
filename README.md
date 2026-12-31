@@ -12,6 +12,8 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000`. The app shell is cached on first load. While online, app files are fetched with cache revalidation and refresh the offline copy; when offline, the latest cached files are used.
 
+On supported browsers, install the app from the browser's install or add-to-home-screen menu. On iOS, use Safari's **Add to Home Screen** action. The included HVAC snowflake icon is provided in PNG sizes for installed app icons and as SVG for browser tabs.
+
 ## Deploy to GitHub Pages
 
 The `Deploy to GitHub Pages` workflow publishes the repository root whenever changes are pushed to `main`, or when run manually from the Actions tab. In the repository's Pages settings, set the build and deployment source to **GitHub Actions**. App, manifest, data, and service-worker references are relative to the app directory, so the project also works from a GitHub Pages subpath. Load it online once to install the offline cache.
